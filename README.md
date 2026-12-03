@@ -1,7 +1,7 @@
 <h1>ExpNo 7 : Implement Alpha-beta pruning of Minimax Search Algorithm for a Simple TIC-TAC-TOE game</h1> 
 
-<h3>Name:   UDHAYAMOORTHY A    </h3>
-<h3>Register Number/Staff Id:    2122245040477    </h3>
+<h3>Name:   UDHAYAMOORTHY A   </h3>
+<h3>Register Number/Staff Id:    212225040477         </h3>
 
 
 <H3>Aim:</H3>
